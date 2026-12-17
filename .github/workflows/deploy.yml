@@ -36,5 +36,5 @@ jobs:
     steps:
       - name: Output information
         run: |        
-          echo "MONGODB_USERNAME= ${{ env.MONGODB_USERNAME }} "   ##  $MONGODB_USERNAME IS ALSO CORRECT 
+          echo "MONGODB_USERNAME= ${{ env.MONGODB_USERNAME }} "   ##  $MONGODB_USERNAME IS ALSO CORRECT & this will not be prited username cause it is not defined in the env of deploy job
           echo "MONGODB_DB_NAME= ${{ env.MONGODB_DB_NAME }} "
